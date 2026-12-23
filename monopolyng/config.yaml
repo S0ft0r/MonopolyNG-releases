@@ -1,0 +1,21 @@
+# Шаблон: 1.0.2 подставляется только в проверенной публикации.
+name: Монополия НП — сервер
+version: "1.0.2"
+slug: monopolyng
+description: Сервер сетевых партий Монополии НП
+url: https://github.com/S0ft0r/MonopolyNG-releases/tree/main/monopolyng
+arch:
+  - amd64
+  - aarch64
+image: "ghcr.io/s0ft0r/monopolyng-ha"
+stage: experimental
+startup: services
+boot: auto
+init: true
+timeout: 30
+ports:
+  45821/tcp: 45821
+  45822/udp: 45822
+ports_description:
+  45821/tcp: Игровой сервер HTTP в локальной сети
+  45822/udp: Поиск сервера в локальной сети
