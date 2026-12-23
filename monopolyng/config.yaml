@@ -1,6 +1,6 @@
-# Шаблон: 1.0.4 подставляется только в проверенной публикации.
+# Шаблон: 1.0.5 подставляется только в проверенной публикации.
 name: Монополия НП — сервер
-version: "1.0.4"
+version: "1.0.5"
 slug: monopolyng
 description: Сервер сетевых партий Монополии НП
 url: https://github.com/S0ft0r/MonopolyNG-releases/tree/main/monopolyng
@@ -8,7 +8,6 @@ arch:
   - amd64
   - aarch64
 image: "ghcr.io/s0ft0r/monopolyng-ha"
-stage: experimental
 startup: services
 boot: auto
 init: true
