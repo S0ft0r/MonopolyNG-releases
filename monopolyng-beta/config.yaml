@@ -1,0 +1,26 @@
+# Шаблон: 1.0.5.1 подставляется только в проверенной публикации.
+name: Монополия НП — сервер (beta)
+version: "1.0.5.1"
+slug: monopolyng-beta
+stage: experimental
+description: Экспериментальный (beta) сервер сетевых партий Монополии НП
+url: https://github.com/S0ft0r/MonopolyNG-releases/tree/main/monopolyng-beta
+arch:
+  - amd64
+  - aarch64
+image: "ghcr.io/s0ft0r/monopolyng-ha"
+startup: services
+boot: auto
+init: true
+timeout: 30
+ports:
+  45821/tcp: 45821
+  45822/udp: 45822
+ports_description:
+  45821/tcp: Игровой сервер HTTP в локальной сети
+  45822/udp: Поиск сервера в локальной сети
+ingress: true
+ingress_port: 8099
+panel_title: Монополия НП (beta)
+panel_icon: mdi:dice-multiple
+panel_admin: false
