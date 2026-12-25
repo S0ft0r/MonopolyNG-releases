@@ -1,6 +1,6 @@
-# Шаблон: 1.0.6.3 подставляется только в проверенной публикации.
+# Шаблон: 1.0.6.4 подставляется только в проверенной публикации.
 name: Монополия НП — сервер (beta)
-version: "1.0.6.3"
+version: "1.0.6.4"
 slug: monopolyng-beta
 stage: experimental
 description: Экспериментальный (beta) сервер сетевых партий Монополии НП
@@ -23,4 +23,4 @@ ingress: true
 ingress_port: 8099
 panel_title: Монополия НП (beta)
 panel_icon: mdi:dice-multiple
-panel_admin: false
+panel_admin: true
