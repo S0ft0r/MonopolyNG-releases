@@ -1,6 +1,6 @@
-# Шаблон: 1.0.5 подставляется только в проверенной публикации.
+# Шаблон: 1.0.6 подставляется только в проверенной публикации.
 name: Монополия НП — сервер
-version: "1.0.5"
+version: "1.0.6"
 slug: monopolyng
 description: Сервер сетевых партий Монополии НП
 url: https://github.com/S0ft0r/MonopolyNG-releases/tree/main/monopolyng
@@ -18,3 +18,8 @@ ports:
 ports_description:
   45821/tcp: Игровой сервер HTTP в локальной сети
   45822/udp: Поиск сервера в локальной сети
+ingress: true
+ingress_port: 8099
+panel_title: Монополия НП
+panel_icon: mdi:dice-multiple
+panel_admin: true
